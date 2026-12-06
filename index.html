@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nardos Chilotaw | Grade 11 Portfolio</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color:#24202a;
+    background:linear-gradient(135deg,#fff0f7 0%,#f7edff 50%,#eef7ff 100%);
+    min-height:100vh;
+}
+nav {
+    display:flex; justify-content:space-between; align-items:center;
+    padding:22px 8%;
+    background:rgba(255,255,255,.72);
+    backdrop-filter:blur(12px);
+    position:sticky; top:0; z-index:10;
+    border-bottom:1px solid rgba(255,255,255,.8);
+}
+.logo { color:#be185d; font-size:1.35rem; font-weight:800; }
+nav span { color:#6b7280; font-weight:600; }
+.hero { padding:70px 8% 40px; text-align:center; }
+.avatar {
+    width:115px; height:115px; margin:0 auto 22px;
+    border-radius:50%; display:grid; place-items:center;
+    color:white; font-size:2.5rem; font-weight:800;
+    background:linear-gradient(135deg,#ec4899,#8b5cf6);
+    box-shadow:0 15px 35px rgba(190,24,93,.25);
+}
+.badge {
+    display:inline-block; padding:9px 17px; border-radius:999px;
+    background:#fce7f3; color:#be185d; font-weight:800;
+    font-size:.85rem; margin-bottom:18px;
+}
+h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1.05; margin-bottom:15px; }
+.subtitle { max-width:700px; margin:auto; color:#6b7280; font-size:1.08rem; line-height:1.8; }
+.container { max-width:1000px; margin:0 auto; padding:30px 8% 70px; }
+.section-title { text-align:center; margin:30px 0 22px; color:#9d174d; }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.card {
+    background:rgba(255,255,255,.82);
+    border:1px solid rgba(255,255,255,.95);
+    border-radius:22px; padding:25px;
+    box-shadow:0 15px 45px rgba(80,30,70,.10);
+}
+.card h3 { color:#be185d; margin-bottom:10px; }
+.card p { color:#667085; line-height:1.65; }
+.about {
+    margin-top:20px; padding:30px; text-align:center;
+    background:rgba(255,255,255,.75); border-radius:25px;
+    box-shadow:0 15px 45px rgba(80,30,70,.08);
+}
+.about p { color:#667085; line-height:1.8; max-width:760px; margin:auto; }
+.avatar img { width:100%; height:100%; object-fit:cover; border-radius:50%; }
+.contact { text-align:center; }
+.contact .links { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin-top:18px; }
+.btn {
+    display:inline-block; padding:12px 24px; border-radius:999px;
+    background:linear-gradient(135deg,#ec4899,#8b5cf6);
+    color:white; font-weight:700; text-decoration:none;
+}
+footer { text-align:center; padding:25px; color:#6b7280; }
+@media(max-width:750px) {
+    .cards { grid-template-columns:1fr; }
+    nav { padding:18px 5%; }
+    .hero { padding:55px 5% 30px; }
+    .container { padding-left:5%; padding-right:5%; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">My Portfolio</div>
+    <span>Grade 11 Student</span>
+</nav>
+
+<section class="hero">
+    <div class="avatar"><img src="photo.jpg" alt="Nardos Chilotaw" onerror="this.remove();this.parentNode.textContent='N'"></div>
+    <div class="badge">GRADE 11 • STUDENT PORTFOLIO</div>
+    <h1>Nardos Chilotaw</h1>
+    <p class="subtitle">
+        Welcome to my personal portfolio. I am a Grade 11 student at Kings.
+        This portfolio presents a little about me, my education, and my goals.
+    </p>
+</section>
+
+<main class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I am a Grade 11 student who is focused on learning, personal growth,
+            and building a successful future. I enjoy developing my knowledge,
+            discovering new ideas, and improving my skills step by step.
+        </p>
+    </div>
+
+    <h2 class="section-title">My Information</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Full Name</h3>
+            <p>Nardos Chilotaw</p>
+        </div>
+        <div class="card">
+            <h3>Grade</h3>
+            <p>Grade 11</p>
+        </div>
+        <div class="card">
+            <h3>Current School</h3>
+            <p>Kings</p>
+        </div>
+        <div class="card">
+            <h3>Education</h3>
+            <p>Currently studying in Grade 11 and working toward my academic goals.</p>
+        </div>
+        <div class="card">
+            <h3>My Goal</h3>
+            <p>To learn more, improve my skills, and prepare for a successful future.</p>
+        </div>
+        <div class="card">
+            <h3>Personal Growth</h3>
+            <p>Learning from new experiences and becoming better every day.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Study Planner</h3>
+            <p>A weekly schedule I designed to balance my school subjects, homework, and rest so I can stay organized and reach my academic goals.</p>
+        </div>
+        <div class="card">
+            <h3>Science Class Research</h3>
+            <p>A research project where I explored a science topic, collected information from reliable sources, and presented my findings to my class.</p>
+        </div>
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>This website, which I built to present myself, my education, and my goals using HTML and CSS and published online with GitHub Pages.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Contact</h2>
+    <div class="about contact">
+        <p>Feel free to reach out to me.</p>
+        <div class="links">
+            <a class="btn" href="mailto:nardoschilotaw228@gmail.com">Email</a>
+        </div>
+    </div>
+</main>
+
+<footer>© 2026 Nardos Chilotaw • Grade 11 • Kings</footer>
+</body>
+</html>
